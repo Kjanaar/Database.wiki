@@ -1,0 +1,7 @@
+![image](https://github.com/Kjanaar/Database/assets/170253493/a6ba2d7c-c2cb-4d2d-bfd1-dc937bc8bcb3)
+![image](https://github.com/Kjanaar/Database/assets/170253493/83892cb0-dc3a-44ba-9726-38eb0eaeb89e)
+![image](https://github.com/Kjanaar/Database/assets/170253493/71e69dca-2aed-494a-b04e-5b4312efebfe)
+![image](https://github.com/Kjanaar/Database/assets/170253493/15b59578-7a52-464c-b959-45deae455bc6)
+![image](https://github.com/Kjanaar/Database/assets/170253493/9da13bb9-1d05-4a3a-9971-7a09a0ac4aae)
+![image](https://github.com/Kjanaar/Database/assets/170253493/3bb0d895-34f4-49e7-aba9-1be6efd2b0df)
+![image](https://github.com/Kjanaar/Database/assets/170253493/dfa863ca-aaae-4758-9393-cdd5bc889f67)
