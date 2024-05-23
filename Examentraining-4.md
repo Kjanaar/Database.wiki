@@ -1,0 +1,5 @@
+![image](https://github.com/Kjanaar/Database/assets/170253493/a36b7245-397f-495f-9b4c-84480b395ac0)
+![image](https://github.com/Kjanaar/Database/assets/170253493/b667db25-2bb6-4c09-bb30-64e049ad769e)
+![image](https://github.com/Kjanaar/Database/assets/170253493/cf2635d1-59bc-469c-8046-30391aaa4308)
+![image](https://github.com/Kjanaar/Database/assets/170253493/71745d3c-dcfb-45de-8c86-9e5659c2cdd7)
+![image](https://github.com/Kjanaar/Database/assets/170253493/7ac0543d-8d2e-4e56-a424-0248e08f13f3)
